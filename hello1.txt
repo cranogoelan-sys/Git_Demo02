@@ -7,3 +7,4 @@ This is the 2nd line.
 6th line added in feature-2
 Line added from local rep after first pust to remote demo02
 7th line added from remopte
+8th line added in remote hello1.txt
