@@ -6,3 +6,4 @@ This is the 2nd line.
 5th line added from remote.
 6th line added in feature-2
 Line added from local rep after first pust to remote demo02
+7th line added from remopte
