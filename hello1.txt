@@ -5,4 +5,4 @@ This is the 2nd line.
 4th line added from local repo.
 5th line added from remote.
 6th line added in feature-2
-
+Line added from local rep after first pust to remote demo02
